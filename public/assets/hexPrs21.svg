@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1000 1000" version="1.1"
+    xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+    xml:space="preserve" xmlns:serif="http://www.serif.com/"
+    style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(0.480159,0,0,0.480159,19.84127,53.452381)">
+        <path d="M1000,1560L428.423,1245L428.423,615L1000,300L1571.577,615L1571.577,1245L1000,1560ZM1064.5,430.697L1000,395.15L511.757,664.225L511.757,1195.775L852.693,1383.668L852.693,1254.74L639.956,1136.606L639.956,723.006L934.935,559.182L935.719,803.886L1064.5,803.886L1064.5,430.697ZM936.027,1429.593L1000,1464.85L1488.243,1195.775L1488.243,664.225L1148.26,476.858L1148.248,605.756L1359.713,722.822L1359.713,1137.821L1067.7,1299.5L1065.843,1096L936.027,1096L936.027,1429.593ZM1148.239,705.955L1148.224,866.103L852.693,866.03L852.693,705.581L723.467,778.003L723.608,1082.348L852.693,1154.575L852.695,994.049L1148.139,994.096L1149.39,1158.947L1276.5,1083L1276.5,777.198L1148.239,705.955Z" style="fill:url(#_Linear1);"/>
+    </g>
+    <defs>
+        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(1143.153533,0,0,1260,428.423234,930)"><stop offset="0" style="stop-color:rgb(0,7,33);stop-opacity:1"/><stop offset="0.46" style="stop-color:rgb(23,52,74);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(83,166,181);stop-opacity:1"/></linearGradient>
+    </defs>
+</svg>
