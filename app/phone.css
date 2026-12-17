@@ -1,0 +1,450 @@
+.art {
+  display: flex;
+  align-items: center;
+}
+.art > .triptych {
+  flex: none;
+  position: relative;
+  height: auto;
+  aspect-ratio: 3;
+  background-size: 100% 100%;
+}
+.triptych > svg {
+  display: block;
+  width: 100%;
+}
+.farmerPhone {
+  position: absolute;
+  left: 49.9%;
+  top: 45.5%;
+  width: 1.26%;
+  transform: rotate(10deg);
+  border-radius: 12%;
+  overflow: hidden;
+}
+.products .heroPhone {
+  padding: 0;
+  background: none;
+  box-shadow: none;
+  border-radius: 14% / 7%;
+}
+.miniApp {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 316/625;
+  container-type: inline-size;
+  text-align: left;
+}
+.miniApp > [inert] {
+  position: absolute;
+  inset: 0;
+}
+.miniApp .handset {
+  width: 316px;
+  height: 625px;
+  max-height: none;
+  margin: 0;
+  transform-origin: top left;
+  transform: scale(calc(100cqw / 316px));
+}
+.miniApp > button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background: none;
+  border-radius: 14% / 7%;
+  cursor: zoom-in;
+}
+.handset {
+  text-align: left;
+  letter-spacing: normal;
+  isolation: isolate;
+}
+.appHeading,
+.inset strong,
+.stats,
+.appTour,
+.tourTabs,
+.tourTabs button,
+.jumpField,
+.phoneZones,
+.compare,
+.inset label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.appHeading {
+  justify-content: space-between;
+  margin: 0 0 8px;
+}
+.appHeading h3 {
+  margin: 0 !important;
+  flex: 1;
+  font-size: 21px;
+  font-weight: 400;
+}
+.appHeading button {
+  padding: 5px;
+  position: relative;
+  display: grid;
+  background: #1d2c29;
+  border-radius: 100%;
+}
+.appHeading button span {
+  position: absolute;
+  right: 3px;
+  top: 2px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffba41;
+}
+.handset p,
+.handset .subline {
+  font-size: 12px;
+  line-height: 1.42;
+  margin: 7px 0 10px;
+  color: #adbfba;
+  width: auto;
+}
+.handset button:hover {
+  opacity: 1;
+  filter: brightness(1.23);
+}
+.handset .notice {
+  font-size: 12px;
+  text-align: left;
+}
+.stats {
+  flex-wrap: wrap;
+}
+.stats button,
+.sensorCard,
+.inset {
+  background: #111917;
+  border: 1px solid #22302d;
+  padding: 10px;
+  border-radius: 14px;
+  text-align: left;
+  color: #afc2be;
+  font-size: 11px;
+}
+.stats button {
+  flex: 1 1 27%;
+  padding: 9px;
+}
+.stats button:nth-child(n + 4) {
+  flex-basis: 43%;
+}
+.stats b,
+.sensorCard b {
+  font-size: 17px;
+  font-weight: 400;
+  letter-spacing: -0.04em;
+  color: #f2fcfa;
+  display: block;
+  margin-top: 3px;
+}
+.stats span,
+.stats em {
+  display: block;
+  height: 3px;
+  border-radius: 6px;
+  background: #263431;
+  margin-top: 7px;
+}
+.stats em {
+  background: #2cbe88;
+}
+.stats button:nth-child(4) em {
+  background: #fc786b;
+}
+.cardGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+  margin-bottom: 8px;
+}
+.sensorCard {
+  min-width: 0;
+}
+.sensorCard svg {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+}
+.sensorCard span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.sensorCard span:after {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ink);
+}
+.inset {
+  margin: 10px 0;
+  font-size: 13px;
+  line-height: 1.4;
+}
+.inset strong {
+  color: #fff;
+  font-weight: 500;
+}
+.inset label {
+  justify-content: space-between;
+  font-size: 12px;
+}
+.inset select {
+  max-width: 54%;
+  padding: 7px;
+  border-radius: 10px;
+  background: #21332f;
+  color: white;
+  border: 0;
+  font-size: 12px;
+}
+.insight {
+  background: linear-gradient(125deg, #183329, #101917);
+}
+.insight strong {
+  color: #94eac1;
+}
+.insight > b {
+  display: block;
+  color: white;
+  font-size: 16px;
+  margin-top: 10px;
+}
+.accessory strong b {
+  margin-left: auto;
+  font-weight: 400;
+  color: #b8e6d4;
+}
+.accessory button[aria-pressed="true"] {
+  color: #f7d895;
+  background: #443723;
+}
+.compare {
+  width: 100%;
+  flex-wrap: wrap;
+  padding: 9px 0 3px;
+  background: transparent;
+  font-size: 12px;
+}
+.compare b {
+  margin-left: auto;
+}
+.compare progress {
+  margin: 0;
+  height: 6px;
+}
+.compare[aria-pressed="true"] {
+  color: #99f4cf;
+}
+.phoneZones button {
+  flex: 1;
+  font-size: 12px;
+  border-radius: 14px;
+  color: #cfdedc;
+  padding: 8px 3px;
+  background: #1a2826;
+}
+.phoneZones button[aria-pressed="true"] {
+  background: #a0efd1;
+  color: #10231e;
+}
+.monitor {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  margin-bottom: 9px;
+  background: #16211e;
+}
+.monitor canvas {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.monitor span {
+  position: absolute;
+  bottom: 7px;
+  left: 7px;
+  background: #081918cd;
+  padding: 5px 8px;
+  border-radius: 12px;
+  font-size: 10px;
+  color: #bafada;
+}
+.handset .menuRow {
+  padding: 15px;
+  font-size: 14px;
+}
+.jumpField {
+  justify-content: center;
+  padding: 11px;
+  margin-top: 8px;
+  color: #b6d9ce;
+  font-size: 12px;
+}
+.appTour {
+  justify-content: center;
+  gap: 44px;
+  margin: 40px auto 12px;
+}
+.appTour .handset {
+  margin: 0;
+}
+.tourTabs {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  padding: 9px;
+  background: #f5faffed;
+  backdrop-filter: blur(13px);
+  border-radius: 25px;
+}
+.tourTabs button {
+  font-size: 14px;
+  gap: 12px;
+  color: #15261d;
+  background: none;
+  border-radius: 18px;
+  padding: 12px 17px;
+}
+.tourTabs button[aria-pressed="true"] {
+  background: #0a1716;
+  color: white;
+}
+.appDialog {
+  margin: auto;
+  overflow: visible;
+  max-height: 96svh;
+  max-width: 94vw;
+  width: 316px;
+}
+.appDialog .handset {
+  margin: 0;
+  max-height: calc(100svh - 94px);
+}
+.appDialog .dismiss {
+  position: absolute;
+  top: -39px;
+  right: 0;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  background: white;
+  color: black;
+  display: grid;
+  place-content: center;
+}
+body:has(.appDialog[open]) {
+  overflow: hidden;
+}
+.soilToggle,
+.layerChoice {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  color: white;
+  display: grid;
+  place-items: center;
+  background: #10262ad9;
+  border: 1px solid #fff4;
+  border-radius: 28px;
+  padding: 13px;
+}
+.soilToggle[aria-pressed="true"] {
+  color: #10262a;
+  background: white;
+}
+.layerChoice {
+  top: 68px;
+  right: auto;
+  left: 14px;
+  padding: 7px 10px;
+  font-size: 12px;
+}
+@media (max-width: 760px) {
+  .appTour {
+    flex-direction: column-reverse;
+    gap: 18px;
+    margin-top: 24px;
+    padding-inline: 12px;
+  }
+  .tourTabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    width: min(100%, 410px);
+    padding: 6px;
+  }
+  .tourTabs button {
+    font-size: 11px;
+    justify-content: center;
+    flex-direction: column;
+    gap: 4px;
+    padding: 7px 2px;
+  }
+  .appTour .handset {
+    max-height: 78svh;
+  }
+  .soilToggle {
+    right: 8px;
+    top: 8px;
+    padding: 10px;
+  }
+  .layerChoice {
+    top: 55px;
+    left: 8px;
+  }
+  .stage {
+    height: clamp(196px, 33svh, 325px);
+  }
+  .lab .handset {
+    max-height: clamp(410px, 63svh, 625px);
+  }
+  .handset .dock {
+    padding: 9px 2px;
+  }
+  .selectors b {
+    font-size: 12px;
+  }
+}
+@media (max-width: 360px) {
+  .viewbar button {
+    font-size: 11px;
+    padding: 7px 6px;
+    gap: 3px;
+  }
+  .viewbar {
+    left: 4px;
+  }
+  .soilToggle {
+    right: 4px;
+    padding: 8px;
+  }
+  .selectors b {
+    font-size: 11px;
+  }
+}
+.forecast {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #091a16;
+  padding: 10px 14px;
+  border-radius: 13px;
+  font-size: 11px;
+}
+.forecast b {
+  display: block;
+  font-size: 18px;
+  color: #a6f4d4;
+}

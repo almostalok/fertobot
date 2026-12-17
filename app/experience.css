@@ -1,0 +1,128 @@
+.handset {
+  position: relative;
+}
+.handset .appHeading .count {
+  min-width: 16px;
+  height: 16px;
+  width: auto;
+  padding: 0 4px;
+  display: grid;
+  place-items: center;
+  font-size: 10px;
+  border-radius: 10px;
+  top: -5px;
+  right: -4px;
+  background: #ffbf54;
+  color: #121810;
+  font-weight: 700;
+}
+.shot {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding: 6px;
+  border-radius: 13px;
+  background: #192d29;
+  color: #bccec9;
+  font-size: 11px;
+  text-align: left;
+  width: 100%;
+  margin: 8px 0;
+  border: 1px solid #36534d;
+}
+.shot img {
+  width: 28%;
+  aspect-ratio: 1.64;
+  object-fit: cover;
+  border-radius: 8px;
+}
+.shot b {
+  display: block;
+  font-size: 13px;
+  color: #f5fbff;
+  margin-bottom: 3px;
+}
+.shot svg {
+  margin-left: auto;
+}
+.alertBanner {
+  position: absolute;
+  top: 31px;
+  left: 9px;
+  right: 9px;
+  box-shadow: 0 8px 25px #02191066;
+}
+.alertBanner .shot {
+  margin: 0;
+  background: #1c3832fa;
+}
+.miniApp .alertBanner {
+  display: none;
+}
+.photoReview img {
+  width: 100%;
+  display: block;
+}
+.photoReview > button:first-of-type {
+  padding: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  cursor: zoom-in;
+}
+.fullShot {
+  margin: auto;
+  width: min(94vw, 900px);
+  border-radius: 18px;
+  overflow: hidden;
+}
+.fullShot button {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  border-radius: 50%;
+  background: #091813c9;
+  color: white;
+  padding: 6px;
+  display: grid;
+}
+.inbox {
+  max-height: 274px;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: #37695a transparent;
+}
+.inbox .phoneZones {
+  position: sticky;
+  top: 0;
+  background: #0a100f;
+  padding-bottom: 4px;
+}
+@media (max-width: 990px) {
+  .viewbar button {
+    padding: 9px;
+    font-size: 12px;
+  }
+  .viewbar {
+    left: 8px;
+  }
+  .soilToggle {
+    right: 8px;
+  }
+}
+@media (max-width: 460px), (min-width: 761px) and (max-width: 880px) {
+  .viewbar button svg {
+    display: none;
+  }
+  .viewbar button {
+    padding: 8px;
+  }
+  .monitor span {
+    font-size: 9px;
+  }
+}
+@media (max-width: 345px) {
+  .viewbar button {
+    padding: 7px 6px;
+    font-size: 11px;
+  }
+}
